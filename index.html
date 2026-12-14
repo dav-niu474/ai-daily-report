@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>AI 热点与 GitHub 热榜日报 · 2026-12-13</title>
+<title>AI 热点与 GitHub 热榜日报 · 2026-12-14</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;800;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -161,6 +161,7 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .topic .t-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .topic .heat{font-size:12px;font-weight:700;letter-spacing:.08em;padding:3px 10px;border-radius:999px}
 .heat-now{background:var(--red-soft);color:var(--red)}
+.heat-wait{background:var(--amber-soft);color:var(--amber)}
 .topic h4{font-family:"Noto Serif SC",serif;font-weight:800;font-size:clamp(18px,3vw,22px);margin:10px 0 6px;line-height:1.45}
 .topic p{margin:0;color:var(--muted);font-size:14.5px}
 .topic .row{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
@@ -180,7 +181,7 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .actions p{margin:0;font-size:15px}
 .actions p span{color:var(--inkband-mut)}
 .archive-card{display:flex;gap:18px;align-items:flex-start;background:var(--card);
-  border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);flex-wrap:wrap}
+  border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);flex-wrap:wrap;margin-bottom:12px}
 .archive-date{font-family:"IBM Plex Mono",monospace;text-align:center;min-width:76px}
 .archive-date .d{font-size:26px;font-weight:600;line-height:1.1}
 .archive-date .m{font-size:12px;color:var(--muted);letter-spacing:.08em}
@@ -198,22 +199,22 @@ footer a:hover{text-decoration:underline}
 <div id="progress"></div>
 <header class="mast"><div class="wrap">
   <div class="mast-top">
-    <span>2026 年 12 月 13 日 · 星期日</span>
-    <span><b>正式刊</b> · 第 002 期</span>
+    <span>2026 年 12 月 14 日 · 星期一</span>
+    <span><b>正式刊</b> · 第 003 期</span>
     <span>为 Dada 定制 · 对照你的 449 个 Star 收藏</span>
   </div>
   <h1 class="paper-name">AI 热点与 GitHub 热榜日报</h1>
   <p class="paper-sub">捕 捉 信 息 差 · 先 人 一 步 试 用 与 选 题</p>
   <div class="headline-band">
     <span class="kicker">今日一句话判断</span>
-    <h2>Agent 从桌面走向<em>口袋</em>、从单开走向<em>多开</em>，<br>创作侧开始「<em>反解</em>」爆款</h2>
-    <p>手机上原生跑 DeepSeek Harness（dsh-Go）、多 Coding Agent 并行编排（orca / t3code）冲上热榜前列；视频逐镜反解（rea-video）、无视频模型拍短片（lemo-opuscar）这类创作者 Skill 集群上榜。模型侧主线是「小模型循环复用」——8GB 显存本地写整首歌的 ACE Music、26.4B 循环 MoE 基座，都在用同一份权重多跑几遍换能力。</p>
+    <h2>创作工具链在「<em>去模型化</em>」，<br>小模型在「<em>去服务器化</em>」</h2>
+    <p>HeyGen 开源的 hyperframes 用 HTML/CSS/JS 直接渲染 MP4 冲上热榜第 2，2MB 的 sculta 想替代无头 Blender 给 Agent 建模——视频和 3D 生产正在变成代码问题；模型侧 Zyphra 的 8.8B 扩散模型、Cloudflare 的 Clef 2 决策模型、Aleph Alpha 的单卡 MoE 扎堆开源，「小而专、能本地跑」成了 12 月的主旋律。与此同时监管信号升温：加州下令准备 AI 紧急关停指引、美国官员与大厂私下谈联邦管控。</p>
   </div>
   <div class="stats">
-    <div class="stat"><div class="n">+3.5k</div><div class="l">dsh-Go 今日涨星 · GitRank 今日第 2</div></div>
-    <div class="stat"><div class="n">8<small> GB</small></div><div class="l">ACE Music 本地写整首歌的显存门槛</div></div>
+    <div class="stat"><div class="n">+2.7k</div><div class="l">hyperframes 今日涨星 · GitRank 今日第 2</div></div>
+    <div class="stat"><div class="n">2<small> MB</small></div><div class="l">sculta 建模引擎体积 · 想替代无头 Blender</div></div>
     <div class="stat"><div class="n">11<small> 个</small></div><div class="l">GitHub 热榜精选项目</div></div>
-    <div class="stat"><div class="n">3<small> 个</small></div><div class="l">信息差选题 · 今天都能发</div></div>
+    <div class="stat"><div class="n">3<small> 个</small></div><div class="l">信息差选题 · 两个今天就发</div></div>
   </div>
 </div></header>
 
@@ -227,72 +228,71 @@ footer a:hover{text-decoration:underline}
 <section id="verdict">
   <div class="sec-head"><span class="no">00</span><h3>今日判断 · 三句话</h3><span class="note">创作者视角，不是资讯搬运</span></div>
   <div class="verdict">
-    <div class="v-card"><span class="tag">判断一 · 进口袋</span>
-      <p>dsh-Go 把 Coding Agent 装进手机 App、本地运行。<b>通勤改代码</b>不再是段子——谁先实测本地与 SSH 两条路的边界，谁先拿到这个选题。</p></div>
-    <div class="v-card"><span class="tag">判断二 · 多开</span>
-      <p>orca 与 t3code 双双上榜，你都已 Star。Agent 的工作方式从「一个干活」变成<b>「多个并行、人做裁判」</b>，三 Agent 同题实测正当时。</p></div>
-    <div class="v-card"><span class="tag">判断三 · 反解</span>
-      <p>rea-video 逐镜拆爆款、lemo-opuscar 不用视频模型拍短片。创作侧的 Skill 正在把<b>「复刻」做成文件</b>，对短剧创作者是直接的生产力。</p></div>
+    <div class="v-card"><span class="tag">判断一 · 去模型化</span>
+      <p>hyperframes 用网页代码渲染 MP4、sculta 用 2MB 引擎替代无头 Blender。视频和 3D 生产正在变成<b>代码问题</b>：可控、可复现、零抽卡。</p></div>
+    <div class="v-card"><span class="tag">判断二 · 去服务器化</span>
+      <p>8.8B 扩散模型、决策模型、单卡 MoE 扎堆开源。<b>「小而专、能本地跑」</b>是 12 月主旋律，先实测再转发分数的人拿到信息差。</p></div>
+    <div class="v-card"><span class="tag">判断三 · 监管升温</span>
+      <p>加州下令准备危险 AI 紧急关停指引，美国官员与大厂私下谈联邦管控。<b>规则面</b>正在收紧，值得单独跟踪、别和传闻混为一谈。</p></div>
   </div>
 </section>
 
 <section id="hot">
-  <div class="sec-head"><span class="no">01</span><h3>AI 热点 · 时间线</h3><span class="note">厂商自报数据已标注，待独立复核</span></div>
+  <div class="sec-head"><span class="no">01</span><h3>AI 热点 · 时间线</h3><span class="note">12 月 13 日报道 · 厂商自报数据已标注</span></div>
   <ol class="timeline">
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 12 日 17:16 · <a href="https://www.ithome.com/1/040/982.htm" target="_blank" rel="noopener">IT之家</a></span>
-      <h4><a href="https://www.ithome.com/1/040/982.htm" target="_blank" rel="noopener">ACE Music v1 Flash 开源：8GB 显存本地生成整首歌</a></h4>
-      <p>基于 Qwen3.5 2B 循环 Transformer，最长生成 10 分钟、48kHz、支持 30 种语言。源码 Apache-2.0，权重为社区许可，商用需先核对条款。</p>
-      <div class="angle"><b>影响</b>　创作者配乐本地化：不用云端额度、不用等排队，笔记本就能出整首歌——今天选题 3 的主角。</div>
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · Zyphra 发布，经 <a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">AI.info 日报</a></span>
+      <h4><a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">Zyphra 发布 ZAYA1.5-8B-Diffusion：8.8B 扩散模型写代码</a></h4>
+      <p>Apache-2.0 开源的 8.8B 扩散式模型，自起草、自验证 token；官方称 SWE-bench Verified 61.1%（厂商自报，待独立复核）。</p>
+      <div class="angle"><b>影响</b>　扩散解码杀进代码 / Agent 赛道。今天选题 2 的主角——可本地实测，别只转发分数。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 3 日首发 · 12 月 12 日报道扩散 · <a href="https://cryptobriefing.com/allen-institute-ai-molmo-3-3d-vision/" target="_blank" rel="noopener">CryptoBriefing</a></span>
-      <h4><a href="https://cryptobriefing.com/allen-institute-ai-molmo-3-3d-vision/" target="_blank" rel="noopener">Molmo 3 开源 3D 空间理解：权重、代码、训练数据全开</a></h4>
-      <p>Ai2 发布 4B / 8B 两个规格，单点距离准确率约 83%，对照 Gemini 4 Argon 的 62%（Ai2 自报，待复核）。</p>
-      <div class="angle"><b>影响</b>　机器人与 AR 的开源地基又厚一层；全开源（含训练数据）在空间理解赛道并不多见。</div>
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · <a href="https://tpsreport.news/" target="_blank" rel="noopener">TPS Report</a></span>
+      <h4><a href="https://tpsreport.news/" target="_blank" rel="noopener">Cloudflare 发布 Clef 2 开放权重决策模型</a></h4>
+      <p>Qwen4 MoE 骨干，能读文本 / JSON / 最多 32 张图，输出概率而非文本；定价 $0.24 / 百万输入 token，Apache-2.0。</p>
+      <div class="angle"><b>影响</b>　「决策模型」是给 Agent 做路由与审核的便宜小脑子——判断类调用不必再烧大模型。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 12 日 · <a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">AI 日报 12 月 12 日</a></span>
-      <h4><a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">硅心科技开源 aiXdecision-4B：专做 Agent 高频判断的小模型</a></h4>
-      <p>4B 参数专攻 Agent 的高频决策环节，SWE Decision Bench 92.50% 居首（厂商自报），Apache-2.0 开源。</p>
-      <div class="angle"><b>影响</b>　Agent 的「小脑」独立成类：大模型想大事，小模型管高频判断，成本结构随之改变。</div>
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · <a href="https://tpsreport.news/" target="_blank" rel="noopener">TPS Report</a></span>
+      <h4><a href="https://tpsreport.news/" target="_blank" rel="noopener">Google 发布 Nano Banana 3 图像模型</a></h4>
+      <p>主打精准编辑、图层与透明度，在 Gemini / Flow 免费可用。</p>
+      <div class="angle"><b>影响</b>　图像竞争从「生成」转向「编辑」——谁先做一轮编辑实测，谁先占住这个角度。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 12 日 · <a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">AI 日报 12 月 12 日</a></span>
-      <h4><a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">Claude Ship 上线：AI 审查、修复并批准 PR</a></h4>
-      <p>Agent 的权限从写代码扩到批代码。社区担忧随之而来：自动批准会不会削弱测试把关、放大竞态问题？</p>
-      <div class="angle"><b>影响</b>　治理规则成为新的配置面——「什么能自动批」本身就是值得讲清的工程话题。</div>
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · <a href="https://tpsreport.news/" target="_blank" rel="noopener">TPS Report</a></span>
+      <h4><a href="https://tpsreport.news/" target="_blank" rel="noopener">Aleph Alpha 发布 Bienenelfe-Mini：单卡可跑的 MoE</a></h4>
+      <p>11.9B 英德双语 MoE、激活仅 0.65B，单卡可跑，Apache-2.0，并附每个训练阶段的检查点。</p>
+      <div class="angle"><b>影响</b>　训练全过程开放是学习金矿：不只是权重，连「怎么训出来的」都能拆开看。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 12 日 · <a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">AI 日报 12 月 12 日</a></span>
-      <h4><a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">中国电信开源 ASC：把 SKILL.md 编译成伪代码 Skill</a></h4>
-      <p>公开 Skill 总量已超 171 万。ASC 把自然语言写的 SKILL.md 编译为伪代码形式，追求更稳的执行与复用。</p>
-      <div class="angle"><b>影响</b>　Skill 生态进入编译优化阶段：从「写提示词」到「编译技能」，和今天热榜的创作者 Skill 集群互为注脚。</div>
-    </article></li>
-    <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 12 日 · <a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">AI 日报 12 月 12 日</a></span>
-      <h4><a href="https://lininn.cn/page/ai-daily-2026-12-12-daily" target="_blank" rel="noopener">Pinecone 开源 pg_pinecone：在 pgvector 列上做向量搜索</a></h4>
-      <p>100 万条 768 维向量的索引仅 136MB（Pinecone 自家基准，未独立验证），Apache-2.0。</p>
-      <div class="angle"><b>影响</b>　RAG 不迁库也能升级检索——对已经在用 Postgres 的团队是低成本利好。</div>
+      <span class="src"><span class="dot">●</span> 12 月 11 日行政令 · 12 月 13 日报道 · <a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">AI.info 日报</a></span>
+      <h4><a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">监管升温：加州准备 AI 紧急关停指引</a></h4>
+      <p>加州州长 Newsom 12 月 11 日行政令要求准备危险 AI 紧急关停指引；Axios 报道美国官员与大厂私下谈联邦管控（未成定案）。</p>
+      <div class="angle"><b>影响</b>　从州级关停指引到联邦管控私下谈判，规则面信号在加密——跟踪即可，别抢跑结论。</div>
     </article></li>
     <li class="t-item minor"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 2.22 版本说明披露 · <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/" target="_blank" rel="noopener">Google Developers Blog</a></span>
-      <h4><a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/" target="_blank" rel="noopener">TensorFlow 进入维护模式，未给出支持周期</a></h4>
-      <p>TensorFlow 2.22 的版本说明披露其进入维护模式，但没有公布后续支持周期。</p>
-      <div class="angle"><b>影响</b>　回顾向内容，时效不紧；适合攒一篇「一个时代的框架」式的长帖，不必抢今天。</div>
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · 未证实 · <a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">AI.info 日报</a></span>
+      <h4><a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">OpenAI IPO 传闻（未证实）</a></h4>
+      <p>Business Insider 称 OpenAI 希望 2027 年初具备上市条件，规模与估值未定。引用时须注明未证实。</p>
+      <div class="angle"><b>影响</b>　传闻级消息，不抢发；等确切进展再跟进，避免替传闻背书。</div>
+    </article></li>
+    <li class="t-item"><article class="t-card">
+      <span class="src"><span class="dot">●</span> 12 月 13 日 · <a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">AI.info 日报</a> · <a href="https://tpsreport.news/" target="_blank" rel="noopener">TPS Report</a></span>
+      <h4><a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">GPT-6.3 Astra 后续：24 小时持久推理进 API beta</a></h4>
+      <p>24 小时持久推理进入 API beta；有人用它写 C++ 动画引擎，做出了 30 秒动画。</p>
+      <div class="angle"><b>影响</b>　与 hyperframes「代码做视频」互为注脚：长推理 + 代码渲染，正在重塑短片生产方式。</div>
     </article></li>
   </ol>
-  <div class="rumor"><b>传闻提示</b>　昨日 DeepSeek IPO 传闻仍未证实，本期不重复展开；有确切消息再跟进。</div>
 </section>
 
 <section id="github">
-  <div class="sec-head"><span class="no">02</span><h3>GitHub 热榜精选 · 11 个</h3><span class="note">GhTrends 与 GitRank 双榜交叉，口径见页脚</span></div>
+  <div class="sec-head"><span class="no">02</span><h3>GitHub 热榜精选 · 11 个</h3><span class="note">Trending、GitRank、GhTrends 三榜交叉，口径见页脚</span></div>
   <div class="controls" role="group" aria-label="按主题筛选">
     <button class="chip" data-filter="all" aria-pressed="true">全部</button>
-    <button class="chip" data-filter="pocket" aria-pressed="false">口袋与多开</button>
-    <button class="chip" data-filter="creator" aria-pressed="false">创作 Skill</button>
-    <button class="chip" data-filter="infra" aria-pressed="false">基础设施</button>
-    <button class="chip" data-filter="nonai" aria-pressed="false">非 AI 信息差</button>
+    <button class="chip" data-filter="creator" aria-pressed="false">创作工具链</button>
+    <button class="chip" data-filter="local" aria-pressed="false">本地跑模型</button>
+    <button class="chip" data-filter="agent" aria-pressed="false">Agent 与 Skill</button>
+    <button class="chip" data-filter="info" aria-pressed="false">信息差</button>
     <button class="chip" data-filter="mine" aria-pressed="false">已 Star</button>
     <span class="spacer"></span>
     <label class="sortlab" for="sort">排序</label>
@@ -304,127 +304,131 @@ footer a:hover{text-decoration:underline}
   </div>
   <div id="repo-list"></div>
   <div class="empty" id="repo-empty">这个筛选下今天没有项目，换个主题看看。</div>
+  <div class="rumor"><b>榜上常客</b>　context-mode、ponytail、security-audit-skill、worldmonitor 等已收藏 / 已报道项目仍在 Trending 高位，无重大新版本，本期不重复展开。</div>
 </section>
 
 <section id="try">
   <div class="sec-head"><span class="no">03</span><h3>值得抢先试用的开源产品</h3><span class="note">先试先发，教程就是流量</span></div>
   <div class="try-grid">
-    <article class="try"><span class="step">TRY 01 · 装 App 即可</span>
-      <h4><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">ccch1mneyyy/dsh-Go</a></h4>
-      <p>手机指挥 Coding Agent：Ubuntu + Node 装进 App 本地运行，无需 root / Termux，也可 SSH 连桌面。</p>
-      <p class="cost">注意：<b>非官方客户端</b>，账号与密钥安全先核对再登录主力账号。</p></article>
-    <article class="try"><span class="step">TRY 02 · 拆一条爆款</span>
-      <h4><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a></h4>
-      <p>视频逆向 Skill：逐镜拆解并分类实拍 / AI / 代码制作，输出 VIDEO.md 复刻方案。</p>
-      <p class="cost">试用方式：<b>配合 Agent 使用</b>，拆完直接产出选题 2 的证据文件。</p></article>
-    <article class="try"><span class="step">TRY 03 · 8GB 本地写歌</span>
-      <h4><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">ACE-Music/ACE-Music-V1-Flash</a></h4>
-      <p>8GB 显存本地生成整首歌，有 ComfyUI 模板可直接套用，最长 10 分钟、30 种语言。</p>
-      <p class="cost">注意：<b>权重为社区许可</b>，商用表述前先核对条款。</p></article>
-    <article class="try"><span class="step">TRY 04 · 基础设施</span>
-      <h4><a href="https://github.com/h4ckf0r0day/obscura" target="_blank" rel="noopener">h4ckf0r0day/obscura</a></h4>
-      <p>从零写的 Rust 无头浏览器，CDP 兼容 Playwright / Puppeteer，不依赖 Chromium。</p>
-      <p class="cost">试用方式：拿现有抓取脚本换引擎跑一遍，<b>兼容性需实测</b>。</p></article>
-    <article class="try"><span class="step">TRY 05 · 即装即用</span>
-      <h4><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">tt-a1i/archify</a></h4>
-      <p>把想法、方案、代码库变成 10 类交互式 HTML 图表与架构诊断，科技自媒体的配图刚需。</p>
-      <p class="cost">试用方式：<b>Skill 即装即用</b>，先拿本期某个项目做一张图解试水。</p></article>
+    <article class="try"><span class="step">TRY 01 · 已 Star · 上手成本中</span>
+      <h4><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a></h4>
+      <p>短视频创作者优先：用 HTML/CSS/JS 与可 seek 动画逐帧渲染确定性 MP4，CLI / Agent Skill / Studio 三种入口。</p>
+      <p class="cost">试用方式：先做一条 <b>15 秒演示片</b>，直接产出选题 1 的素材。</p></article>
+    <article class="try"><span class="step">TRY 02 · 新发现 · 成本极低</span>
+      <h4><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener">AlexsJones/llmfit</a></h4>
+      <p>一条命令检测 CPU / GPU / 显存，按适配度与预估 tok/s 排名数百个模型，回答「我的机器能跑什么」。</p>
+      <p class="cost">试用方式：<b>一条命令出结果</b>，跑完再决定要不要下 ZAYA1.5 实测。</p></article>
+    <article class="try"><span class="step">TRY 03 · 新发现 · 上手成本中</span>
+      <h4><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></h4>
+      <p>约 2MB 纯 Rust 建模引擎，替代 Agent 场景的无头 Blender：声明式图元 / 布尔 / 倒角，导出 GLB / STEP / STL。</p>
+      <p class="cost">试用方式：实测生成一个<b>可打印零件</b>，验证「2MB 替代 Blender」的含金量。</p></article>
+    <article class="try"><span class="step">TRY 04 · 新发现 · 上手成本中</span>
+      <h4><a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener">arjun988/blender-skills</a></h4>
+      <p>94 个 Blender Agent Skill，经 MCP 编排建模 / 材质 / 灯光 / 导出，用自然语言驱动重型软件。</p>
+      <p class="cost">试用方式：与 sculta 对照实测——<b>瘦身工具 vs 给重型软件装 Agent 接口</b>。</p></article>
   </div>
 </section>
 
 <section id="topics">
-  <div class="sec-head"><span class="no">04</span><h3>信息差选题池</h3><span class="note">三个都是今天发 · 点按钮复制标题</span></div>
+  <div class="sec-head"><span class="no">04</span><h3>信息差选题池</h3><span class="note">两个今天发 · 点按钮复制标题</span></div>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-now">时效：今天发</span><span class="form">短视频 + 图文教程</span></div>
-    <h4>《手机上原生跑 Coding Agent：dsh-Go 实测》</h4>
-    <p>角度：本地运行 vs SSH 连桌面两条路都走一遍，讲清「通勤改代码」的真实边界——能干什么、卡在哪、安不安全。</p>
-    <div class="row"><button class="copy-btn" data-copy="手机上原生跑 Coding Agent：dsh-Go 实测">复制标题</button>
-    <span class="evidence">证据：<a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">github.com/ccch1mneyyy/dsh-Go</a></span></div>
+    <div class="t-top"><span class="heat heat-now">时效：今天发 · 窗口 48 小时</span><span class="form">短视频 + 图文</span></div>
+    <h4>《不用视频模型，写网页做视频：hyperframes 实测》</h4>
+    <p>角度：同一条演示，代码渲染 vs 视频模型比成本与一致性——可控可复现零抽卡，是创作者最听得懂的账。</p>
+    <div class="row"><button class="copy-btn" data-copy="不用视频模型，写网页做视频：hyperframes 实测">复制标题</button>
+    <span class="evidence">证据：<a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">github.com/heygen-com/hyperframes</a></span></div>
   </article>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-now">时效：今天发</span><span class="form">短视频演示 + 图文</span></div>
-    <h4>《把爆款短剧逐镜反解成文件：rea-video + lemo-opuscar 复刻全流程》</h4>
-    <p>角度：从逐镜拆解到代码生成短片，全程不用视频模型。「反解」叙事 + 成品对照，对短剧与创作类读者最有杀伤力。</p>
-    <div class="row"><button class="copy-btn" data-copy="把爆款短剧逐镜反解成文件：rea-video + lemo-opuscar 复刻全流程">复制标题</button>
-    <span class="evidence">证据：<a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">rea-video</a> · <a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener">lemo-opuscar</a></span></div>
+    <div class="t-top"><span class="heat heat-now">时效：今天抢解读</span><span class="form">图文 + 短视频</span></div>
+    <h4>《8.8B 小模型 SWE-bench 61%：扩散解码是什么》</h4>
+    <p>角度：ZAYA1.5 本地实测 + 机制解读——自起草自验证的扩散解码为什么能杀进代码赛道，分数之外讲清原理。</p>
+    <div class="row"><button class="copy-btn" data-copy="8.8B 小模型 SWE-bench 61%：扩散解码是什么">复制标题</button>
+    <span class="evidence">证据：<a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">ai.info/daily/2026-12-13</a></span></div>
   </article>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-now">时效：今天发</span><span class="form">短视频 + 图文</span></div>
-    <h4>《8GB 显存笔记本本地写整首歌：ACE Music v1 Flash》</h4>
-    <p>角度：现场生成一首中文歌，顺带讲清循环 Transformer 为什么小、以及权重许可对商用的限制——把「能不能商用」讲透就是差异化。</p>
-    <div class="row"><button class="copy-btn" data-copy="8GB 显存笔记本本地写整首歌：ACE Music v1 Flash">复制标题</button>
-    <span class="evidence">证据：<a href="https://www.ithome.com/1/040/982.htm" target="_blank" rel="noopener">IT之家报道</a> · <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">GitHub 仓库</a></span></div>
+    <div class="t-top"><span class="heat heat-wait">时效：可等 · 趁在榜发更好</span><span class="form">短视频</span></div>
+    <h4>《让 AI 黑客攻击我刚写的网站》</h4>
+    <p>角度：用 shannon 实打自有站，再与审计结果对照——只打自有资产，把「AI 渗透测试」演成看得懂的攻防。</p>
+    <div class="row"><button class="copy-btn" data-copy="让 AI 黑客攻击我刚写的网站">复制标题</button>
+    <span class="evidence">证据：<a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener">github.com/KeygraphHQ/shannon</a></span></div>
   </article>
 </section>
 
 <section id="actions">
   <div class="sec-head"><span class="no">05</span><h3>今日优先行动</h3><span class="note">按顺序做，今天只抓三件</span></div>
   <ul class="actions">
-    <li><span class="when">行动 1</span><p>装 dsh-Go，记录手机指挥 Agent 的全流程。<span>直接产出选题 1 的素材，本地与 SSH 两条路都录。</span></p></li>
-    <li><span class="when">行动 2</span><p>用 rea-video 拆一条爆款，产出 VIDEO.md。<span>作为选题 2 的核心证据，再接 lemo-opuscar 复刻。</span></p></li>
-    <li><span class="when">行动 3</span><p>本地或 ComfyUI 跑通 ACE Music，生成一首中文歌。<span>先核对权重许可，再定商用相关表述。</span></p></li>
+    <li><span class="when">行动 1</span><p>今天试 hyperframes，做一条 15 秒演示片。<span>直接产出选题 1 的素材，趁 48 小时窗口发出去。</span></p></li>
+    <li><span class="when">行动 2</span><p>跑 llmfit 看本机能跑什么。<span>再决定要不要下载 ZAYA1.5 做本地实测，支撑选题 2。</span></p></li>
+    <li><span class="when">行动 3</span><p>过一遍 cursor/plugins 的 plugin.json 规范。<span>评估自己的 Skill 要不要双发到 Cursor 生态。</span></p></li>
   </ul>
 </section>
 
 <section id="archive">
   <div class="sec-head"><span class="no">06</span><h3>往期归档</h3><span class="note">同一网页每日更新，往期保留在此</span></div>
   <article class="archive-card">
+    <div class="archive-date"><div class="d">13</div><div class="m">2026 · DEC</div></div>
+    <div class="body">
+      <h4>2026 年 12 月 13 日 · 星期日<span class="badge b-cat">正式刊 · 第 002 期</span></h4>
+      <p>一句话判断：Agent 从桌面走向口袋、从单开走向多开，创作侧开始「反解」爆款；小模型循环复用成主线。</p>
+    </div>
+  </article>
+  <article class="archive-card">
     <div class="archive-date"><div class="d">12</div><div class="m">2026 · DEC</div></div>
     <div class="body">
       <h4>2026 年 12 月 12 日 · 星期六<span class="badge b-cat">试刊 · 第 001 期</span></h4>
-      <p>一句话判断：主线不是又一个模型，而是 Agent 开始拼续航与成本——GPT-6.3 Astra 长任务与上下文压缩 / 记忆 / 路由占满热榜。</p>
+      <p>首期——GPT-6.3 Astra 发布、Claude Duet 全面开放，context-mode / worldmonitor 等上榜。</p>
     </div>
   </article>
 </section>
 
 <footer>
-  <div>核对说明：本期于 2026 年 12 月 13 日 08:22（Asia/Shanghai）前后核对。GhTrends 2026-12-13 期的排名窗口为 2026-12-11 UTC 全天，GitRank 为核对时的今日榜，两榜口径不同，卡片中已分别标注；Star 数为核对时约数；「已 Star / 新发现」按你的 449 个 Star 清单核对；厂商自报数据已在文中标注。</div>
+  <div>核对说明：本期于 2026 年 12 月 14 日 08:22（Asia/Shanghai）核对。GitHub 数据来自 GitHub Trending 今日榜、GitRank 今日榜与 GhTrends 2026-12-14 期（窗口为 2026-12-12 UTC 全天），三榜口径不同，卡片中已分别标注；Star 数为核对时约数；「已 Star / 新发现」按你的 449 个 Star 收藏核对；厂商自报数据已在文中标注，未证实消息已注明。</div>
   <div class="srcs">
-    <span>榜单来源：</span>
-    <a href="https://www.ghtrends.dev/daily/2026-12-13/" target="_blank" rel="noopener">GhTrends 2026-12-13 期</a>
-    <a href="https://gitrank.cc/en/hot/today/" target="_blank" rel="noopener">GitRank 今日热榜</a>
+    <span>热点来源：</span>
+    <a href="https://ai.info/daily/2026-12-13" target="_blank" rel="noopener">AI.info 日报 2026-12-13</a>
+    <a href="https://tpsreport.news/" target="_blank" rel="noopener">TPS Report</a>
   </div>
   <div>润圆为 Dada 编 · AI 科技自媒体创作者视角 · 明早 8 点多更新下一期</div>
 </footer>
 </main>
 <script>
 var REPOS=[
- {rank:1,name:"tiann/iDroid",lang:"C++",total:0,totalLabel:"—",gain:2853,gainLabel:"窗口 +2,853",board:"GhTrends 第 1",cat:"nonai",catLabel:"非 AI 信息差",mine:false,
-  desc:"在 Android 应用里原生运行未修改的 iOS 固件用户空间，无 CPU 模拟，由 ikernel 应答内核调用；仍在开发中。",
-  angle:"非 AI 的信息差：演示即传播。注意合规与完成度，别把开发中说成可用产品。"},
- {rank:2,name:"ccch1mneyyy/dsh-Go",lang:"Dart",total:49000,totalLabel:"约 49k",gain:3500,gainLabel:"今日约 +3.5k",board:"GhTrends 第 3（窗口 +2,718）· GitRank 今日第 2",cat:"pocket",catLabel:"口袋与多开",mine:false,
-  desc:"DeepSeek Harness 非官方 Android 客户端：Ubuntu + Node 装进 App 本地运行，无需 root / Termux，也可 SSH 连桌面。",
-  angle:"Coding Agent 进口袋。今天选题 1 的主角，通勤改代码的边界值得实测。"},
- {rank:3,name:"stablyai/orca",lang:"TypeScript",total:177000,totalLabel:"约 177k",gain:3000,gainLabel:"今日约 +3.0k",board:"GhTrends 第 4（+2,396）· GitRank 第 4",cat:"pocket",catLabel:"口袋与多开",mine:true,
-  desc:"在独立 worktree 里并行跑多个终端 Coding Agent，并对比各家的解法。",
-  angle:"多 Agent 并行 + 人做裁判。适合三 Agent 同题实测，你已 Star 过它。"},
- {rank:4,name:"pingdotgg/t3code",lang:"TypeScript · MIT",total:98000,totalLabel:"约 98k",gain:1500,gainLabel:"今日约 +1.5k",board:"GitRank 第 11",cat:"pocket",catLabel:"口袋与多开",mine:true,
-  desc:"跨端控制平面，驱动你已有的 Claude Code / Codex / ACP Agent，而不是再造一个 Agent。",
-  angle:"与 orca 做横评选题：一个管并行对比，一个管跨端调度，你两个都已 Star。"},
- {rank:5,name:"h4ckf0r0day/obscura",lang:"Rust · Apache-2.0",total:41000,totalLabel:"约 41k",gain:925,gainLabel:"今日约 +925",board:"GitRank 第 12 · NEW",cat:"infra",catLabel:"基础设施",mine:false,
-  desc:"从零写的 Rust 无头浏览器，CDP 兼容 Playwright / Puppeteer，不依赖 Chromium。",
-  angle:"Agent 的浏览器基础设施正在被重写；兼容性是实测时最值得验证的一点。"},
- {rank:6,name:"Prism-Shadow/penguin-harness",lang:"TypeScript · Apache-2.0",total:3800,totalLabel:"约 3.8k",gain:359,gainLabel:"今日约 +359",board:"GitRank 第 14 · NEW",cat:"infra",catLabel:"基础设施",mine:false,
-  desc:"LLM Agent 的 RSI 递归自我改进框架，把模型、算法、基准统一到同一套 harness 里。",
-  angle:"小而新，正是抢先解读的窗口：自我改进从论文概念变成可跑的框架。"},
- {rank:7,name:"HKUDS/Game-Anything",lang:"JavaScript · MIT",total:6400,totalLabel:"约 6.4k",gain:550,gainLabel:"今日约 +550",board:"GitRank 第 15",cat:"creator",catLabel:"创作 Skill",mine:false,
-  desc:"把任意学习主题变成可交互的浏览器游戏。",
-  angle:"教育创作者的现成选题：拿一个知识点现场变游戏，演示感拉满。"},
- {rank:8,name:"lemomo-ai/lemo-opuscar",lang:"JavaScript",total:29000,totalLabel:"约 29k",gain:667,gainLabel:"今日约 +667",board:"GitRank 第 17",cat:"creator",catLabel:"创作 Skill",mine:false,
-  desc:"Claude Code Skill 工具箱，含 99 个电影风格提示词；不用视频模型，用代码做动态图形与短片。",
-  angle:"反共识创作角度：不拼视频模型，拼代码与审美。和 rea-video 组成选题 2。"},
- {rank:9,name:"JuneYaooo/rea-video",lang:"Python · Apache-2.0",total:18000,totalLabel:"约 18k",gain:449,gainLabel:"今日约 +449",board:"GitRank 第 23",cat:"creator",catLabel:"创作 Skill",mine:false,
-  desc:"视频逆向 Skill：逐镜拆解并分类实拍 / AI / 代码制作，输出 VIDEO.md 复刻方案。",
-  angle:"对短剧创作者最有用的一件：把「看懂爆款」变成一份可执行文件。"},
- {rank:10,name:"tt-a1i/archify",lang:"JavaScript · Apache-2.0",total:109000,totalLabel:"约 109k",gain:933,gainLabel:"今日约 +933",board:"GitRank 第 26",cat:"creator",catLabel:"创作 Skill",mine:false,
-  desc:"把想法、方案、代码库变成 10 类交互式 HTML 图表，并给出架构诊断。",
-  angle:"科技自媒体刚需：图解与架构图是每期内容都要用的生产力。"},
- {rank:11,name:"gelenmedya/rustyfiles",lang:"Rust · MIT",total:7100,totalLabel:"约 7.1k",gain:1200,gainLabel:"今日约 +1.2k",board:"GitRank 今日第 1",cat:"nonai",catLabel:"非 AI 信息差",mine:false,
-  desc:"Windows / macOS 的 Rust 文件管理器：双栏布局、压缩包当文件夹打开、空格预览。",
-  angle:"非 AI 信息差：Rust 重写基础工具是持续热点，文件管理器是最新一例。"}
+ {rank:1,name:"heygen-com/hyperframes",lang:"TypeScript · Apache-2.0",total:102000,totalLabel:"约 102k",gain:2700,gainLabel:"今日约 +2.7k",board:"GitRank 今日榜第 2（↑69）",cat:"creator",catLabel:"创作工具链",mine:true,
+  desc:"HeyGen 开源框架，把 HTML/CSS/JS 与可 seek 动画渲染成确定性 MP4，CLI / Agent Skill / Studio 逐帧做视频。",
+  angle:"你已收藏、今天爆发。和昨天的 lemo-opuscar、rea-video 连成线：短视频生产从调视频模型转向写代码渲染，可控可复现零抽卡。选题：复刻一条产品演示，与视频模型版比成本。"},
+ {rank:2,name:"wrong-nebula/sculta",lang:"Rust",total:0,totalLabel:"—",gain:2440,gainLabel:"窗口 +2,440",board:"GhTrends 第 3",cat:"creator",catLabel:"创作工具链",mine:false,
+  desc:"约 2MB 纯 Rust 建模引擎，替代 Agent 场景的无头 Blender：声明式图元 / 布尔 / 倒角，导出 GLB / STEP / STL，内置预览与蓝图。",
+  angle:"「2MB 替代 Blender」是强钩子。实测生成一个可打印零件，就能把钩子变成证据。"},
+ {rank:3,name:"chaonengluo1999-prog/mmrt",lang:"Python",total:0,totalLabel:"—",gain:1707,gainLabel:"窗口 +1,707",board:"GhTrends 第 6",cat:"info",catLabel:"无障碍",mine:false,
+  desc:"中国手语视频转中文文本与语音：ResNet18 + BiLSTM + CTC 解码 gloss，DeepSeek 翻译成句，React 对照界面。",
+  angle:"无障碍 + 国产模型，传播面超出技术圈；讲的时候别夸大准确率。"},
+ {rank:4,name:"Hithink-Tech-Org/Financial-API",lang:"MIT · open-core",total:5500,totalLabel:"约 5.5k",gain:587,gainLabel:"今日约 +587",board:"GitRank 第 4 · NEW",cat:"agent",catLabel:"Agent 与 Skill",mine:false,
+  desc:"同花顺官方 A 股数据封装，提供 MCP / CLI / Python SDK；真实数据需账号授权与付费。",
+  angle:"官方数据源下场做 MCP 是信号；价值在解读免费层与付费墙的边界。"},
+ {rank:5,name:"Niko1221/Strata",lang:"C++ · MIT",total:62000,totalLabel:"约 62k",gain:1300,gainLabel:"今日约 +1.3k",board:"GitRank 第 9（↑13）",cat:"local",catLabel:"本地跑模型",mine:false,
+  desc:"本地推理引擎 + 桌面外壳，CUDA / SYCL 内核调优；AMD / Intel 崩溃积压较多。",
+  angle:"与 llmfit 组「本地跑模型全流程」选题；兼容性如实拍，别只报喜。"},
+ {rank:6,name:"KeygraphHQ/shannon",lang:"AI 渗透测试",total:0,totalLabel:"—（未取到）",gain:0,gainLabel:"今日榜在榜",board:"GitHub Trending 今日榜第 6",cat:"agent",catLabel:"Agent 与 Skill",mine:false,
+  desc:"AI 渗透测试：分析源码、识别攻击面、执行真实 exploit 证明漏洞。",
+  angle:"与你已收藏的 security-audit-skill 同属 Agent 做安全。选题：攻击自己 vibe coding 的站，只打自有资产。"},
+ {rank:7,name:"AlexsJones/llmfit",lang:"Rust · MIT",total:40000,totalLabel:"约 40k",gain:287,gainLabel:"今日约 +287",board:"GitHub Trending 第 7 · GitRank 第 76 · NEW",cat:"local",catLabel:"本地跑模型",mine:false,
+  desc:"一条命令检测 CPU / GPU / 显存，按适配度与预估 tok/s 排名数百个模型。",
+  angle:"解决「我的机器能跑什么」，天然适合 60 秒短视频。"},
+ {rank:8,name:"CopilotKit/OpenBot",lang:"TypeScript · MIT · open-core",total:16000,totalLabel:"约 16k",gain:379,gainLabel:"今日约 +379",board:"GitRank 第 38（↑29）",cat:"agent",catLabel:"Agent 与 Skill",mine:false,
+  desc:"可自托管的 AI 同事工作台，任意 LLM / 框架 / 工具，K8s 或本地部署。",
+  angle:"卖点是不绑模型、不绑框架；可与 orca / t3code 做横评。"},
+ {rank:9,name:"cursor/plugins",lang:"TypeScript",total:24000,totalLabel:"约 24k",gain:464,gainLabel:"今日约 +464",board:"GitRank 第 29（↑9）",cat:"agent",catLabel:"Agent 与 Skill",mine:false,
+  desc:"Cursor 官方插件规范与集合，用 plugin.json 打包 Agent Skill。",
+  angle:"Skill 生态进入官方收编；信息差在规范本身，教程现在入场正好。"},
+ {rank:10,name:"arjun988/blender-skills",lang:"TypeScript · MIT",total:7400,totalLabel:"约 7.4k",gain:397,gainLabel:"今日约 +397",board:"GitRank 第 25（↑8）",cat:"creator",catLabel:"创作工具链",mine:false,
+  desc:"94 个 Blender Agent Skill，经 MCP 编排建模 / 材质 / 灯光 / 导出。",
+  angle:"与 sculta 对照：瘦身工具 vs 给重型软件装 Agent 接口，两种路线同框最有看点。"},
+ {rank:11,name:"Ray-lea/Argus",lang:"Rust",total:0,totalLabel:"—",gain:1682,gainLabel:"窗口 +1,682",board:"GhTrends 第 7",cat:"info",catLabel:"非 AI 信息差",mine:false,
+  desc:"Windows 任务管理器，记录每核 CPU / 温度 / 功耗 / GPU 历史，可回溯卡顿时刻；找锁文件 / 端口占用；本地 AI 经 MCP 只读查询。",
+  angle:"「能倒带的任务管理器」是天然演示选题，非 AI 的信息差同样能打。"}
 ];
 var maxGain=Math.max.apply(null,REPOS.map(function(r){return r.gain}));
 var listEl=document.getElementById("repo-list"),emptyEl=document.getElementById("repo-empty");
