@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>AI 热点与 GitHub 热榜日报 · 2026-12-16</title>
+<title>AI 热点与 GitHub 热榜日报 · 2026-12-17</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;800;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -38,8 +38,6 @@ body{margin:0;background:var(--paper);color:var(--ink);
 a{color:inherit}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:50}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-
-/* masthead */
 .mast{border-bottom:3px double var(--line2);padding:26px 0 0}
 .mast-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   font-size:12.5px;color:var(--muted);letter-spacing:.04em}
@@ -63,31 +61,24 @@ h1.paper-name{font-family:"Noto Serif SC",serif;font-weight:900;text-align:cente
 .stat .n small{font-size:13px;color:var(--muted)}
 .stat .l{font-size:12.5px;color:var(--muted);margin-top:2px}
 @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
-
-/* nav */
 nav.toc{position:sticky;top:0;z-index:40;background:var(--paper);
   border-bottom:1px solid var(--line);margin-top:26px}
 nav.toc .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 nav.toc a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:500;
   padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--card);min-height:36px}
 nav.toc a:hover{border-color:var(--red);color:var(--red)}
-
 section{padding:38px 0 6px}
 .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);
   padding-bottom:10px;margin-bottom:20px;flex-wrap:wrap}
 .sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600;font-size:15px}
 .sec-head h3{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(21px,3.4vw,28px);margin:0}
 .sec-head .note{color:var(--muted);font-size:13px;margin-left:auto}
-
-/* verdict */
 .verdict{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 @media(max-width:760px){.verdict{grid-template-columns:1fr}}
 .v-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
 .v-card .tag{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--teal)}
 .v-card p{margin:8px 0 0;font-size:15px}
 .v-card p b{color:var(--red)}
-
-/* hot timeline */
 .timeline{position:relative;margin:0;padding:0;list-style:none}
 .timeline:before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--line2)}
 .t-item{position:relative;padding:0 0 16px 34px}
@@ -107,8 +98,6 @@ section{padding:38px 0 6px}
 .angle{margin-top:12px;background:var(--amber-soft);border-radius:8px;padding:10px 12px;
   font-size:13.5px;color:var(--ink)}
 .angle b{color:var(--amber);letter-spacing:.08em;font-size:12px}
-
-/* repos */
 .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
 .chip{appearance:none;border:1px solid var(--line2);background:var(--card);color:var(--ink);
   font:inherit;font-size:13.5px;font-weight:500;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
@@ -135,8 +124,6 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .repo .desc{color:var(--muted);font-size:14.5px;margin:6px 0 0}
 .repo .angle{background:var(--teal-soft)}
 .repo .angle b{color:var(--teal)}
-.repo .angle a{color:var(--blue);text-decoration:none;word-break:break-all}
-.repo .angle a:hover{text-decoration:underline}
 .meta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:12px;
   font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
 .meta .board{font-family:"Noto Sans SC",sans-serif;font-size:12.5px;color:var(--red);font-weight:700}
@@ -146,8 +133,6 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .board-note{margin-top:14px;border:1px dashed var(--line2);border-radius:12px;padding:14px 18px;
   background:var(--card);font-size:14px;color:var(--muted)}
 .board-note b{color:var(--ink)}
-
-/* try / topics / actions / archive */
 .try-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(max-width:760px){.try-grid{grid-template-columns:1fr}}
 .try{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
@@ -159,6 +144,8 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .try p{margin:0;color:var(--muted);font-size:14px}
 .try .cost{margin-top:10px;font-size:13px}
 .try .cost b{color:var(--teal)}
+.try .cost a{color:var(--blue);text-decoration:none}
+.try .cost a:hover{text-decoration:underline}
 .topic{background:var(--card);border:1px solid var(--line);border-radius:14px;
   padding:20px;margin-bottom:14px;box-shadow:var(--shadow)}
 .topic .t-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -167,6 +154,7 @@ select{font:inherit;font-size:13.5px;background:var(--card);color:var(--ink);
 .heat-wait{background:var(--amber-soft);color:var(--amber)}
 .topic h4{font-family:"Noto Serif SC",serif;font-weight:800;font-size:clamp(18px,3vw,22px);margin:10px 0 6px;line-height:1.45}
 .topic p{margin:0;color:var(--muted);font-size:14.5px}
+.topic .alt{margin-top:8px;font-size:13.5px;color:var(--faint)}
 .topic .row{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
 .copy-btn{appearance:none;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;min-height:38px;
   border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:8px;padding:8px 16px}
@@ -201,22 +189,22 @@ footer a:hover{text-decoration:underline}
 <div id="progress"></div>
 <header class="mast"><div class="wrap">
   <div class="mast-top">
-    <span>2026 年 12 月 16 日 · 星期三</span>
-    <span><b>正式刊</b> · 第 005 期</span>
+    <span>2026 年 12 月 17 日 · 星期四</span>
+    <span><b>正式刊</b> · 第 006 期</span>
     <span>为 Dada 定制 · 对照你的 449 个 Star 收藏</span>
   </div>
   <h1 class="paper-name">AI 热点与 GitHub 热榜日报</h1>
   <p class="paper-sub">捕 捉 信 息 差 · 先 人 一 步 试 用 与 选 题</p>
   <div class="headline-band">
     <span class="kicker">今日一句话判断</span>
-    <h2>视频生成进入「<em>一分钟一镜到底</em>」竞速，<br>Agent 则开始拼「<em>判断力</em>」</h2>
-    <p>同一天 PixVerse V7（60 秒连续生成 + 原生音频，登顶 Artificial Analysis 文生视频榜）、快手可灵 Kling 4.5 Preview（45 秒直出 + 480P 样片模式）、Google Flow 多镜头 Agent（60 秒）三线齐发，短剧的最小生产单位正从「5 秒片段」变成「一分钟成片」；另一边 Gemini Decision 2 与 NVIDIA 开源 Nemotron 3.5 Decision 同日发布，「不生成文字、只给概率」的决策模型成为独立品类。加上 Apple 智能正式登陆中国（接入阿里千问），今天选题密度极高。</p>
+    <h2>Agent 的竞争升级到<br>「<em>能不能实时在场</em>、<em>能不能组队</em>」</h2>
+    <p>Google 同日发布 Gemini Live 1 与全双工 Gemini Live Duplex 1（能边看边听边说），Meta 把 Muse AI Agent 推上智能眼镜 beta；另一边 Perplexity 开源 321B 的 Hydra 1 Flash——一个「训练来组队干活」的开放权重模型，Anthropic 则披露内部约 43,000 个 Agent 同时在跑。桌面侧更热闹：OpenAI Skydive 发布仅几天，开源替代品 Opensky（2 天 2,904 star）、DeskDive（16MB Rust 二进制）已经成串冒出来。对创作者来说，今天最值得抢的是「实时语音 + 桌面 Agent 开源替代潮」这条线，短剧配音、数字人、AI 操作电脑的演示内容都能直接蹭上。</p>
   </div>
   <div class="stats">
-    <div class="stat"><div class="n">60<small> 秒</small></div><div class="l">PixVerse V7 连续生成 · Google Flow 多镜头 Agent</div></div>
-    <div class="stat"><div class="n">45<small> 秒</small></div><div class="l">快手可灵 Kling 4.5 Preview 直出 · 480P 样片模式</div></div>
-    <div class="stat"><div class="n">10<small> 个</small></div><div class="l">GitHub 热榜精选项目 · 4 个已 Star、6 个新发现</div></div>
-    <div class="stat"><div class="n">3<small> 个</small></div><div class="l">信息差选题 · 头号今天就发，窗口 48 小时</div></div>
+    <div class="stat"><div class="n">43,000<small> 个</small></div><div class="l">Anthropic 内部同时运行的 Agent（员工约 5,300 人）</div></div>
+    <div class="stat"><div class="n">321<small>B</small></div><div class="l">Perplexity Hydra 1 Flash · 训练来组队干活的开放权重模型</div></div>
+    <div class="stat"><div class="n">2,904<small> star</small></div><div class="l">Opensky 创建 2 天 · Skydive 开源替代成串冒出</div></div>
+    <div class="stat"><div class="n">10<small> 个</small></div><div class="l">GitHub 热榜精选项目 · 1 个已 Star、9 个新发现</div></div>
   </div>
 </div></header>
 
@@ -230,69 +218,81 @@ footer a:hover{text-decoration:underline}
 <section id="verdict">
   <div class="sec-head"><span class="no">00</span><h3>今日判断 · 三句话</h3><span class="note">创作者视角，不是资讯搬运</span></div>
   <div class="verdict">
-    <div class="v-card"><span class="tag">判断一 · 一分钟成片</span>
-      <p>PixVerse V7、快手可灵 Kling 4.5 Preview、Google Flow 多镜头 Agent 同日齐发，短剧的最小生产单位正从<b>「5 秒片段」变成「一分钟成片」</b>。</p></div>
-    <div class="v-card"><span class="tag">判断二 · 拼判断力</span>
-      <p>Gemini Decision 2 与 NVIDIA 开源 Nemotron 3.5 Decision 同日发布，<b>「不生成文字、只给概率」</b>的决策模型成为独立品类，Agent 开始拼判断力。</p></div>
-    <div class="v-card"><span class="tag">判断三 · 选题密度极高</span>
-      <p>再加上 Apple 智能正式登陆中国（接入阿里千问），今天<b>选题密度极高</b>——先抢 60 秒一镜到底的同题实测。</p></div>
+    <div class="v-card"><span class="tag">判断一 · 实时在场</span>
+      <p>Gemini Live 1 与全双工 Live Duplex 1 同日发布、Meta 把 Muse Agent 推上智能眼镜 beta——Agent 竞争从「会不会干活」升级到<b>「能不能实时在场」</b>。</p></div>
+    <div class="v-card"><span class="tag">判断二 · 能不能组队</span>
+      <p>Perplexity 开源 321B 的 Hydra 1 Flash，把组队训进权重；Anthropic 披露内部约 <b>43,000 个 Agent</b> 同时在跑，组队成了新赛点。</p></div>
+    <div class="v-card"><span class="tag">判断三 · 开源替代潮</span>
+      <p>Skydive 发布仅几天，Opensky（2 天 2,904 star）、DeskDive（16MB Rust 二进制）成串冒出——今天最值得抢的是<b>「实时语音 + 桌面 Agent 开源替代潮」</b>。</p></div>
   </div>
 </section>
 
 <section id="hot">
-  <div class="sec-head"><span class="no">01</span><h3>AI 热点 · 时间线</h3><span class="note">12 月 15 日报道 · 厂商自报数据已标注</span></div>
+  <div class="sec-head"><span class="no">01</span><h3>AI 热点 · 时间线</h3><span class="note">12 月 16 日报道 · 厂商自报数据已标注</span></div>
   <ol class="timeline">
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://pixverse.ai/en/blog/pixverse-unveils-v7" target="_blank" rel="noopener">pixverse.ai 官方博客</a></span>
-      <h4><a href="https://pixverse.ai/en/blog/pixverse-unveils-v7" target="_blank" rel="noopener">PixVerse V7：60 秒连续视频 + 原生音频</a></h4>
-      <p>60 秒连续视频 + 原生音频（beta）、最多 40 镜头、2K、0.1 秒时间戳、50 参考图；官方称 Artificial Analysis 文生视频第一（独立报道指出 Elo 1,209 vs HappyWan 1,197 置信区间重叠）。</p>
-      <div class="angle"><b>影响</b>　短剧制作从拼片段变成写分镜一次生成——今天选题 1 的主角之一。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a> / <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a></span>
+      <h4><a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">Google Gemini Live 1 + 全双工 Live Duplex 1</a></h4>
+      <p>Live 1 为生产级实时对话模型，已在 AI Studio 与 Live Interactions API 上线（70+ 语言、2000+ 声音）；Duplex 1 为全双工模型，可同时看、听、说，beta 中。Google 引 Artificial Analysis 数据称 Duplex 在 Speech-to-Speech 指数排第一、Live 1 第三（厂商引用，未独立核实）；两者缓存输入 token 有 95% 折扣。</p>
+      <div class="angle"><b>为什么重要</b>　语音 Agent 从「对讲机式轮流说话」变成「能打断、能插话的真人式对话」。对创作者：数字人主播、短剧实时配音、语音客服类内容的产品地基变了。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://news.mydrivers.com/1/1173/1173298.htm" target="_blank" rel="noopener">快科技</a> / <a href="https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/" target="_blank" rel="noopener">TechNode</a></span>
-      <h4><a href="https://news.mydrivers.com/1/1173/1173298.htm" target="_blank" rel="noopener">快手可灵 Kling 4.5 Preview：45 秒直出</a></h4>
-      <p>45 秒直出、16,000 token 提示词、480P 样片模式、国内最低 0.11 元/秒（480P）/ 0.57 元/秒（1080P），即梦已接入。</p>
-      <div class="angle"><b>影响</b>　与 V7 同日对打，同题实测最易出圈——同一段短剧脚本两边各跑一遍就是内容。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></span>
+      <h4><a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">Perplexity 开源 Hydra 1 Flash：321B「组队型」开放权重模型</a></h4>
+      <p>321B MoE（每 token 激活 8/288 专家），由 GLM-5.3-Flash 后训练，MIT 权重（FP8-GPTQ），Rust harness 与 CLI 一并开源。训练目标是让多个 Agent 同伴分工、共享白板、互相核查证据；Perplexity 自报 Legal Research Bench v2 55.77%、每任务 0.09 美元（厂商数据）。</p>
+      <div class="angle"><b>为什么重要</b>　第一个把「多 Agent 协作」训进权重本身的开放模型——不是框架层编排，而是模型天生会组队。与 Anthropic 的 Agent 规模化报告同日出现，叙事互相咬合。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://www.aiaffairs.com/technology/google-deepmind-gemini-decision-2-scoring/" target="_blank" rel="noopener">aiaffairs.com</a> / <a href="https://blockedge.org/2026/12/15/nvidia-releases-nemotron-3-5-decision-an-open-weight-model-developers-can-tune-on-their-own-data/" target="_blank" rel="noopener">blockedge.org</a></span>
-      <h4><a href="https://www.aiaffairs.com/technology/google-deepmind-gemini-decision-2-scoring/" target="_blank" rel="noopener">决策模型双发：Gemini Decision 2 与 Nemotron 3.5 Decision</a></h4>
-      <p>Gemini Decision 2 不生成文字只给概率，256K、120–170ms、$0.10/百万输入 token 输出免费，官方称 Decision Index 79 分并列第一；NVIDIA Nemotron 3.5 Decision 开源约 8.5B、OpenMDW-1.1、约 18ms/次。</p>
-      <div class="angle"><b>影响</b>　Agent 判断层成独立产品——不拼智商，拼判断力。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a> / <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">Anthropic 披露 Agent 规模化实证：内部约 43,000 个 Agent 同时运行</a></h4>
+      <p>Anthropic Institute 发布《Evidence from Scaling Agents at Anthropic》：10 月其内部最常用 Agent 平台同时运行约 43,000 个 Agent（员工约 5,300 人），主代码库超 90% 合并变更由 Agent 编写，约三分之一输出 token 花在 Agent 互相检查上；100 个 Agent 团队达到 10 个 Agent 团队 95% 成绩时耗时约十分之一、token 仅多约 14%（Anthropic 自报，含其自述的估计局限）。同日其经济指数报告称 AI 高暴露行业生产率自 2022 年末增长超 20%。</p>
+      <div class="angle"><b>为什么重要</b>　第一次有头部实验室把「Agent 团队的成本结构」量化公开——监督/检查成本是第一大项。做 Agent 产品或内容的人都该读原文。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://aiexplorershub.com/2026-12-15/" target="_blank" rel="noopener">aiexplorershub.com</a> / <a href="https://ai24updates.com/updates/2026-12-15-2000" target="_blank" rel="noopener">ai24updates.com</a></span>
-      <h4><a href="https://aiexplorershub.com/2026-12-15/" target="_blank" rel="noopener">Google Lyria 4 + Flow Agent</a></h4>
-      <p>Lyria 4 先规划歌曲大纲再生成、最长 5 分钟 48kHz、分轨编辑、API $0.10/次；Flow Agent 一个对话做 60 秒多镜头视频。</p>
-      <div class="angle"><b>影响</b>　Google 也加入一分钟竞速，且音乐与视频同日打包推进。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a> / <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a></span>
+      <h4><a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">Google Gemini Titanium：前沿网络防御模型，只给 vetted partners</a></h4>
+      <p>Google DeepMind 发布主打网络防御的前沿模型 Gemini Titanium，经新设 Fairwind Beacon 层级向关键基础设施运营商、盟友政府与授权安全厂商开放；Google 自报用它发现 140 个此前未知的 Chrome 漏洞（未独立核实），无公开 API。</p>
+      <div class="angle"><b>为什么重要</b>　「前沿能力 + 准入层级」成为新发布形态——最强模型先给防御方、普通人用不到。结合 Decepticon 霸榜，攻防两端都在 Agent 化。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m" target="_blank" rel="noopener">dev.to</a></span>
-      <h4><a href="https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m" target="_blank" rel="noopener">Sakana Code 开源 + Fugu Max v2 编排模型</a></h4>
-      <p>Sakana Code 开源（Apache 2.0）+ Fugu Max v2 编排模型（$1/$4.5 每百万 token，送 $10 额度至 2027-01-31，官方自测 75.4% / $0.57 每任务为厂商口径）。</p>
-      <div class="angle"><b>影响</b>　开源 harness + 免费额度，值得抢先试用里排第二。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a> / <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></span>
+      <h4><a href="https://aitrending.dev/" target="_blank" rel="noopener">Meta 一天两发：Muse Agent 上智能眼镜 beta，Muse Video 2 / Image 2 更新</a></h4>
+      <p>Meta 在美国开始智能眼镜上 Muse AI Agent 的 beta 推送；同时媒体模型 Muse Video 2（30 秒带同步音频、多场景、可从末帧续写）与 Muse Image 2 更新，经 Meta Model API 提供，索引价格约视频 0.08 美元/秒、图片 0.01 美元/张（闭源）。</p>
+      <div class="angle"><b>为什么重要</b>　Agent 的载体从桌面扩到眼镜；视频生成价格被压到「按秒计价、随手可算」，短剧/短视频的单集成本模型又变了。</div>
     </article></li>
     <li class="t-item"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/" target="_blank" rel="noopener">macrumors.com</a></span>
-      <h4><a href="https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/" target="_blank" rel="noopener">Apple 智能登陆中国：接入阿里千问</a></h4>
-      <p>iOS 27.3 首批功能，Siri / 写作工具 / 视觉智能接入阿里千问，不含新一代 Siri AI。</p>
-      <div class="angle"><b>影响</b>　与昨日豆包手机关停系统级智能体对照，国行 AI 入口之争有了新变量。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">英伟达开源 Kumo-Labs 表格语言预测模型 TLP</a></h4>
+      <p>把表格当作独立输入模态：Kumo Tabular 读数据、Nemotron 3 Nano 推理，提示词长度不随行数增长；官方示例可处理 7.1 万行表格（转文本需超 2,100 万 token），权重与代码已在 Hugging Face 开源，OpenMDW-1.1 许可可免费商用，目前仅支持最多 10 类分类（厂商数据）。</p>
+      <div class="angle"><b>为什么重要</b>　「表格不是文本」这个判断如果成立，企业数据分析 Agent 的架构要重写。B 端选题的好素材。</div>
+    </article></li>
+    <li class="t-item"><article class="t-card">
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">美图 MiracleVision V6-World 登顶 WBench 核心榜 Navi</a></h4>
+      <p>美图自研视频世界模型以 85.7 分登顶 WBench Navi 榜，场景与主体设定准确性维度第一；美图称未来将与美图 AI Agent 协同，用于影视拍摄、游戏开发、虚拟制片（厂商/榜单自报）。</p>
+      <div class="angle"><b>为什么重要</b>　视频世界模型从「生成片段」走向「可导航的世界」，与你短剧平台的方向直接相关——虚拟制片是下一个可讲的故事。</div>
+    </article></li>
+    <li class="t-item"><article class="t-card">
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">MiniMax M4 方升评测全球第 10；DeepSeek V4.1 Flash 登顶 Blackbox Arena</a></h4>
+      <p>MiniMax M4 在中国信通院方升评测综合 61.5 分排全球第 10，为前十唯一国产模型；M4 Fleet 用约 2000 个 Agent 七天完成 523 道哥德巴赫猜想子问题形式化证明（未证明猜想本身）。DeepSeek 开放权重 V4.1 Flash 1214 在 Blackbox Arena 100 个黑客任务中解出 37 个登顶，每解法成本 1.08 美元为榜单最低（榜单数据）。</p>
+      <div class="angle"><b>为什么重要</b>　国产模型在「Agent 集群做科研」和「低成本攻防」两个极端同时刷存在感，选题时注意区分厂商叙事与可复现证据。</div>
     </article></li>
     <li class="t-item minor"><article class="t-card">
-      <span class="src"><span class="dot">●</span> 12 月 15 日 · <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a></span>
-      <h4><a href="https://aitrending.dev/" target="_blank" rel="noopener">Hugging Face Diffusers.js：浏览器本地跑扩散模型</a></h4>
-      <p>WebGPU 浏览器本地跑扩散模型，无需服务器 / API Key。</p>
-      <div class="angle"><b>影响</b>　生成模型继续往端侧走，浏览器就是推理环境。</div>
+      <span class="src"><span class="dot">●</span> 12 月 16 日 · <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a> / <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></span>
+      <h4><a href="https://aitrending.dev/" target="_blank" rel="noopener">另有两条：Claude 账号登录第三方插件 beta；Claude Code v2.1.349 新增 MCP 事件订阅</a></h4>
+      <p>Anthropic 上线「用 Claude 账号登录第三方插件/应用」beta（Airtable、Vercel、Zapier 等支持），Claude Code v2.1.349 新增 MCP server 事件订阅（beta）。</p>
+      <div class="angle"><b>影响</b>　MCP 从轮询走向推送。</div>
     </article></li>
   </ol>
 </section>
 
 <section id="github">
-  <div class="sec-head"><span class="no">02</span><h3>GitHub 热榜精选 · 10 个</h3><span class="note">Trending 今日榜 / 本周榜 · 4 个已 Star、6 个新发现</span></div>
+  <div class="sec-head"><span class="no">02</span><h3>GitHub 热榜精选 · 10 个</h3><span class="note">Trending 今日榜 / 本周榜 · 1 个已 Star、9 个新发现</span></div>
   <div class="controls" role="group" aria-label="按主题筛选">
     <button class="chip" data-filter="all" aria-pressed="true">全部</button>
-    <button class="chip" data-filter="agent" aria-pressed="false">Agent 与 Skill</button>
-    <button class="chip" data-filter="local" aria-pressed="false">本地跑模型</button>
+    <button class="chip" data-filter="agent" aria-pressed="false">Agent 与方法论</button>
+    <button class="chip" data-filter="desktop" aria-pressed="false">桌面 Agent 替代</button>
     <button class="chip" data-filter="info" aria-pressed="false">其他信息差</button>
     <span class="spacer"></span>
     <label class="sortlab" for="sort">排序</label>
@@ -303,28 +303,32 @@ footer a:hover{text-decoration:underline}
   </div>
   <div id="repo-list"></div>
   <div class="empty" id="repo-empty">这个筛选下今天没有项目，换个主题看看。</div>
-  <div class="board-note"><b>榜首说明</b>　今日榜第 1 名 Decepticon、第 2 名 hyperframes、第 4 名 horizon、第 7 名 context-mode 为前几日已报道，本期不重复展开（Decepticon 16,010 star，一天涨约 2,000）。</div>
+  <div class="board-note"><b>榜首说明</b>　今日榜第 1 名 danieldaeschle/rusty-teams（核对时 2,607 star，昨日报道时 1,855）、第 2 名 heygen-com/hyperframes（108,553 star）、第 4 名 mattpocock/skills（349,587 star）、第 5 名 BitterSecurity/Decepticon（17,929 star，昨日 16,010，一天再涨约 1,900）均为前几日已报道项目，无重大新版本信号，本期不重复展开。以下以新上榜/新发现为主。</div>
 </section>
 
 <section id="try">
-  <div class="sec-head"><span class="no">03</span><h3>值得抢先试用的开源产品</h3><span class="note">先试先发，教程就是流量</span></div>
+  <div class="sec-head"><span class="no">03</span><h3>值得抢先试用的开源产品 · 5 个</h3><span class="note">先试先发，教程就是流量</span></div>
   <div class="try-grid">
-    <article class="try"><span class="step">TRY 01 · 新发现 · 零成本</span>
-      <h4><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></h4>
-      <p>零成本抄顶级工程师的 .agents 目录。</p>
-      <p class="cost">试用方式：克隆下来挑 <b>3–5 个 Skill</b> 装进自己的工作流。</p></article>
-    <article class="try"><span class="step">TRY 02 · 开源 harness + $10 额度</span>
-      <h4><a href="https://sakana.ai/code/" target="_blank" rel="noopener">Sakana Code</a></h4>
-      <p>开源 harness + $10 额度，Windows 暂不支持。</p>
-      <p class="cost">试用方式：趁额度期（至 2027-01-31）<b>跑真实编码任务</b>对比成本。</p></article>
-    <article class="try"><span class="step">TRY 03 · 开源决策模型</span>
-      <h4><a href="https://blockedge.org/2026/12/15/nvidia-releases-nemotron-3-5-decision-an-open-weight-model-developers-can-tune-on-their-own-data/" target="_blank" rel="noopener">Nemotron 3.5 Decision</a></h4>
-      <p>给 Agent 加路由 / 刹车层，需自备推理环境。</p>
-      <p class="cost">试用方式：约 8.5B 开源权重，<b>自备推理环境</b>接入自己的 Agent。</p></article>
-    <article class="try"><span class="step">TRY 04 · 新发现 · 上手中等</span>
-      <h4><a href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener">jesdga95/basalt</a></h4>
-      <p>Blackwell 专用本地推理，C++ 上手中等。</p>
-      <p class="cost">试用方式：有 Blackwell 硬件就做<b>本地推理实测</b>。</p></article>
+    <article class="try"><span class="step">TRY 01 · 新发现 · 上手成本低</span>
+      <h4><a href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">Opensky</a></h4>
+      <p>适合想实测桌面 Agent 又不想绑订阅的人；三平台 + Ollama/Whisper 离线路径是差异点。注意：Gemini Live 模式会持续共享麦克风与屏幕。</p>
+      <p class="cost">试用方式：<b>Node 环境即可</b>，上手成本低。</p></article>
+    <article class="try"><span class="step">TRY 02 · 新发现 · 16MB + MCP</span>
+      <h4><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">DeskDive</a></h4>
+      <p>适合已经在用 Claude Code/Codex 的人，16MB 二进制 + MCP 一键接入，让编码 Agent 直接看你的屏幕做 UI 回归检查；危险动作有本地确认。</p>
+      <p class="cost">试用方式：上手成本低，但项目<b>仅 2 天大，稳定性待观察</b>。</p></article>
+    <article class="try"><span class="step">TRY 03 · Apache 2.0 · 开发预览版</span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">阿里 OpenGuardrail</a></h4>
+      <p>给 Agent 危险操作加「证据闸门」——删文件、改数据库、生产发布前先过 ALLOW/DENY 决策，默认拒绝。适合做 Agent 安全选题或给自己的 Agent 流水线加保险。</p>
+      <p class="cost">试用方式：Apache 2.0 自托管，目前是<b>开发预览版，无生产支持</b>。来源：<a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></p></article>
+    <article class="try"><span class="step">TRY 04 · 端侧 TTS · 非商用许可</span>
+      <h4><a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">Gradium Phonon 系列 TTS</a></h4>
+      <p>三款端侧英文 TTS，最小 q8 量化仅 11.5MB，可离线跑在浏览器/手机 CPU；13M 版盲听自然度 Elo 1,563（厂商数据）。</p>
+      <p class="cost">试用方式：CC BY-NC 4.0 <b>非商用、仅英文</b>——适合做端侧语音演示，不适合直接商用配音。来源：<a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></p></article>
+    <article class="try wide"><span class="step">TRY 05 · 七年磨到 1.0</span>
+      <h4><a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">Hugging Face tokenizers v1.0.0</a></h4>
+      <p>最高比 0.23 快 50 倍，99.99% 编码 token ID 一致，新增 WebAssembly 绑定。</p>
+      <p class="cost">试用方式：适合所有本地推理/RAG 项目，升级前先在副项目<b>验证 ID 一致性</b>。来源：<a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></p></article>
   </div>
 </section>
 
@@ -332,46 +336,56 @@ footer a:hover{text-decoration:underline}
   <div class="sec-head"><span class="no">04</span><h3>信息差选题池</h3><span class="note">头号今天发 · 点按钮复制标题</span></div>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-now">时效：今天发 · 窗口 48 小时</span><span class="form">短视频实测 + 成本表</span></div>
-    <h4>《60 秒一镜到底：PixVerse V7 vs 可灵 4.5，同一段短剧脚本实测》</h4>
-    <p>角度：同一段短剧脚本两边各跑一遍，记录成本与翻车点；一分钟成片是不是真能用，实测说话。</p>
-    <div class="row"><button class="copy-btn" data-copy="60秒一镜到底：PixVerse V7 vs 可灵4.5，同一段短剧脚本实测">复制标题</button>
-    <span class="evidence">证据：<a href="https://pixverse.ai/en/blog/pixverse-unveils-v7" target="_blank" rel="noopener">pixverse.ai 官方博客</a> 与 <a href="https://news.mydrivers.com/1/1173/1173298.htm" target="_blank" rel="noopener">快科技报道</a></span></div>
+    <div class="t-top"><span class="heat heat-now">时效：今天发 · 窗口约 2–3 天</span><span class="form">短视频实测 + 图文横评</span></div>
+    <h4>《OpenAI 桌面 Agent 刚发布，开源社区 48 小时就抄出三个替代品》</h4>
+    <p>角度：Opensky（跨平台+离线）vs DeskDive（极致轻量+MCP）vs Skydive（官方闭源）三方实测：同一任务（打开浏览器查资料并整理成文档）比速度、成本、隐私。</p>
+    <p class="alt">标题候选二：《16MB 的 Rust 程序，想当你电脑的「手」》</p>
+    <div class="row"><button class="copy-btn" data-copy="OpenAI 桌面 Agent 刚发布，开源社区48小时就抄出三个替代品">复制标题</button>
+    <span class="evidence">证据：<a href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">saadkamal/opensky</a> · <a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">lymvista/DeskDive</a></span></div>
   </article>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-wait">时效：本周内发</span><span class="form">图文深度 + 教程</span></div>
-    <h4>《最火的 Agent 项目是一堆 Markdown：Skill 目录战争开打了》</h4>
-    <p>角度：superpowers、mattpocock/skills、openai/plugins 同榜——Skill 分发个人 IP 化，创作者可把流程打包成 Skill 发布。</p>
-    <div class="row"><button class="copy-btn" data-copy="最火的 Agent 项目是一堆 Markdown：Skill 目录战争开打了">复制标题</button>
-    <span class="evidence">证据：<a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a> · <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a> · <a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins</a></span></div>
+    <div class="t-top"><span class="heat heat-now">时效：今天或明天发 · 热度在爬坡</span><span class="form">图文深度 + 60 秒口播</span></div>
+    <h4>《能打断、能插话的 AI 配音来了》</h4>
+    <p>角度：Gemini Live Duplex 1（全双工对话）+ Phonon（11.5MB 端侧 TTS）+ 昨日 Fish Audio Realtime-1 Mini，串成「实时语音三件套」，落点到短剧/数字人的实时互动配音成本。</p>
+    <p class="alt">标题候选二：《11.5MB 的 TTS 跑在手机上，配音演员慌不慌》</p>
+    <div class="row"><button class="copy-btn" data-copy="能打断、能插话的 AI 配音来了">复制标题</button>
+    <span class="evidence">证据：<a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a> · <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a></span></div>
   </article>
 
   <article class="topic">
-    <div class="t-top"><span class="heat heat-wait">时效：可等 2–3 天 · 别拖过本周</span><span class="form">图文解读 + 代码演示</span></div>
-    <h4>《Agent 不拼智商了，拼判断力：决策模型一周三连发》</h4>
-    <p>角度：不生成文字、只给概率的决策模型成为独立品类——给 Agent 加路由 / 刹车层，代码演示最有说服力。</p>
-    <div class="row"><button class="copy-btn" data-copy="Agent 不拼智商了，拼判断力：决策模型一周三连发">复制标题</button>
-    <span class="evidence">证据：<a href="https://www.aiaffairs.com/technology/google-deepmind-gemini-decision-2-scoring/" target="_blank" rel="noopener">aiaffairs.com</a> 与 <a href="https://blockedge.org/2026/12/15/nvidia-releases-nemotron-3-5-decision-an-open-weight-model-developers-can-tune-on-their-own-data/" target="_blank" rel="noopener">blockedge.org</a></span></div>
+    <div class="t-top"><span class="heat heat-wait">时效：可等 1–2 天做扎实 · 长尾好</span><span class="form">图文深度解读</span></div>
+    <h4>《一家公司 5,300 人，43,000 个 AI 员工》</h4>
+    <p>角度：解读 Anthropic 规模化报告 + Perplexity Hydra「组队型模型」，回答普通团队组 Agent 团队的成本结构与适用边界。</p>
+    <p class="alt">标题候选二：《Agent 团队的钱都花在哪？三分之一在互相检查》</p>
+    <div class="row"><button class="copy-btn" data-copy="一家公司5,300人，43,000个AI员工">复制标题</button>
+    <span class="evidence">证据：<a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a> · <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a></span></div>
   </article>
 </section>
 
 <section id="actions">
   <div class="sec-head"><span class="no">05</span><h3>今日优先行动</h3><span class="note">按顺序做，今天只抓三件</span></div>
   <ul class="actions">
-    <li><span class="when">行动 1</span><p>今天实测选题 1（PixVerse V7 vs 可灵 4.5 同脚本），记录成本与翻车点。</p></li>
-    <li><span class="when">行动 2</span><p>克隆 mattpocock/skills 与 superpowers，挑 3–5 个 Skill 装进自己的工作流。</p></li>
-    <li><span class="when">行动 3</span><p>升级 iOS 27.3 实测国行 Apple 智能，与豆包手机事件对照。</p></li>
+    <li><span class="when">行动 1</span><p>实测 DeskDive 的 MCP 接入（约 30 分钟）：把它接进你现有的编码 Agent，让它看一眼短剧平台的页面做 UI 检查——这既是选题 1 的素材，也验证「Agent 的手」对你的开发流有没有真实价值。</p></li>
+    <li><span class="when">行动 2</span><p>发选题 1 的横评：Skydive 开源替代潮窗口只有几天，先发图文版抢时效，视频实测随后。</p></li>
+    <li><span class="when">行动 3</span><p>翻一遍 claude-code-best-practice 与你收藏的 superpowers/skills 的差异：挑 3 条能立刻用在 huobao-drama-ai 开发流的实践，顺手就是一期「我的 Claude Code 配置」内容。</p></li>
   </ul>
 </section>
 
 <section id="archive">
   <div class="sec-head"><span class="no">06</span><h3>往期归档</h3><span class="note">同一网页每日更新，往期保留在此</span></div>
   <article class="archive-card">
+    <div class="archive-date"><div class="d">16</div><div class="m">2026 · DEC</div></div>
+    <div class="body">
+      <h4>2026 年 12 月 16 日 · 星期三<span class="badge b-cat">正式刊 · 第 005 期</span></h4>
+      <p>视频生成进入「一分钟一镜到底」竞速，Agent 开始拼判断力（决策模型成独立品类）；Apple 智能登陆中国。</p>
+    </div>
+  </article>
+  <article class="archive-card">
     <div class="archive-date"><div class="d">15</div><div class="m">2026 · DEC</div></div>
     <div class="body">
       <h4>2026 年 12 月 15 日 · 星期二<span class="badge b-cat">正式刊 · 第 004 期</span></h4>
-      <p>Agent 进入抢桌面、抢入口阶段，但生态开始反噬——豆包手机关停系统级智能体。</p>
+      <p>Agent 进入「抢桌面、抢入口」阶段，但生态开始反噬——Skydive/Gemini 智能体/DeepSeek Flash 与豆包手机关停系统级智能体的反差。</p>
     </div>
   </article>
   <article class="archive-card">
@@ -392,60 +406,56 @@ footer a:hover{text-decoration:underline}
     <div class="archive-date"><div class="d">12</div><div class="m">2026 · DEC</div></div>
     <div class="body">
       <h4>2026 年 12 月 12 日 · 星期六<span class="badge b-cat">试刊 · 第 001 期</span></h4>
-      <p>首期——GPT-6.3 Astra 发布、Claude Duet 全面开放，context-mode / worldmonitor 等上榜。</p>
+      <p>首期——GPT-6.3 Astra 发布、Claude Duet 全面开放，context-mode/worldmonitor 等上榜。</p>
     </div>
   </article>
 </section>
 
 <footer>
-  <div>核对说明：本期于 2026 年 12 月 16 日 08:22（Asia/Shanghai）前后核对；排名来自 GitHub Trending 今日榜 / 本周榜，star 与语言经 GitHub 仓库搜索核对；已 Star / 新发现按你的 449 个收藏核对；厂商自报数字已在文中注明。</div>
+  <div>核对说明：本期于 2026 年 12 月 17 日 08:22（Asia/Shanghai）前后核对；排名来自 GitHub Trending 今日榜 / 本周榜（核对时抓取），总 star 与语言经 GitHub 仓库搜索核对，为核对时数据；除特别注明外未取到今日新增 star，不编造。已 Star / 新发现按你的 449 个收藏核对；AI 热点以 2026 年 12 月 16 日公开报道为主，厂商自报数字已在文中注明。事实与观点分开。</div>
   <div class="srcs">
     <span>热点来源：</span>
-    <a href="https://pixverse.ai/en/blog/pixverse-unveils-v7" target="_blank" rel="noopener">pixverse.ai</a>
-    <a href="https://news.mydrivers.com/1/1173/1173298.htm" target="_blank" rel="noopener">快科技</a>
-    <a href="https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/" target="_blank" rel="noopener">TechNode</a>
-    <a href="https://www.aiaffairs.com/technology/google-deepmind-gemini-decision-2-scoring/" target="_blank" rel="noopener">aiaffairs.com</a>
-    <a href="https://blockedge.org/2026/12/15/nvidia-releases-nemotron-3-5-decision-an-open-weight-model-developers-can-tune-on-their-own-data/" target="_blank" rel="noopener">blockedge.org</a>
-    <a href="https://aiexplorershub.com/2026-12-15/" target="_blank" rel="noopener">aiexplorershub.com</a>
-    <a href="https://ai24updates.com/updates/2026-12-15-2000" target="_blank" rel="noopener">ai24updates.com</a>
-    <a href="https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/" target="_blank" rel="noopener">macrumors.com</a>
+    <a href="https://blip.quest/frontier/2026-12-16/" target="_blank" rel="noopener">blip.quest</a>
     <a href="https://aitrending.dev/" target="_blank" rel="noopener">aitrending.dev</a>
+    <a href="https://wenjiai.cn/news/2026-12-16" target="_blank" rel="noopener">wenjiai.cn</a>
+    <a href="https://github.com/trending?since=daily" target="_blank" rel="noopener">GitHub Trending 今日榜</a>
+    <a href="https://github.com/trending?since=weekly" target="_blank" rel="noopener">GitHub Trending 本周榜</a>
   </div>
   <div>润圆为 Dada 编 · AI 科技自媒体创作者视角 · 明早 8 点多更新下一期</div>
 </footer>
 </main>
 <script>
 var REPOS=[
- {rank:1,name:"NousResearch/hermes-agent",lang:"Python",total:273015,totalLabel:"273,015",board:"今日榜第 3 · 本周榜第 13",cat:"agent",catLabel:"Agent 框架",starred:true,
-  desc:"「会跟你一起成长的 Agent」，个人 Agent 框架强调长期记忆与自我进化。",
-  angle:"与 LangBot、OpenBot 做个人 Agent 框架横评（记忆 / 渠道 / 成本）。"},
- {rank:2,name:"obra/superpowers",lang:"Shell",total:338502,totalLabel:"338,502",board:"今日榜第 6",cat:"agent",catLabel:"Agent 与 Skill",starred:true,
-  desc:"Agentic Skills 框架 + 软件开发方法论。",
-  angle:"最火的 Agent 项目是一堆 Markdown / Shell，Skill 即方法论，适合做「把工作流写成 Skill」教程。"},
- {rank:3,name:"mattpocock/skills",lang:"Shell",total:348264,totalLabel:"348,264",board:"今日榜第 9",cat:"agent",catLabel:"Agent 与 Skill",starred:false,
-  desc:"Matt Pocock 把自己的 .agents 目录开源。",
-  angle:"Skill 分发个人 IP 化，Skill 目录战争开打，创作者可把流程打包成 Skill 发布。"},
- {rank:4,name:"openai/plugins",lang:"JavaScript",total:9190,totalLabel:"9,190",board:"今日榜第 11",cat:"agent",catLabel:"Agent 与 Skill",starred:false,
-  desc:"OpenAI 官方 Plugins 仓库。",
-  angle:"继昨日 openai/skills 后连续两天官方仓库刷榜，选题：Codex 的 Skill 与 Plugin 区别。"},
- {rank:5,name:"shiyu-coder/Kronos",lang:"Python",total:49448,totalLabel:"49,448",board:"今日榜第 8",cat:"info",catLabel:"金融 AI",starred:true,
-  desc:"金融市场语言基础模型。",
-  angle:"回榜说明金融 AI 升温；注意合规，不给投资建议。"},
- {rank:6,name:"jesdga95/basalt",lang:"C++",total:7416,totalLabel:"7,416",board:"本周榜第 9",cat:"local",catLabel:"本地跑模型",starred:false,
-  desc:"为 NVIDIA Blackwell 优化的本地推理引擎。",
-  angle:"适合硬件实测——Blackwell 专用本地推理，C++ 上手中等。"},
- {rank:7,name:"unslothai/unsloth",lang:"Python",total:84215,totalLabel:"84,215",board:"本周榜第 11",cat:"local",catLabel:"本地跑模型",starred:true,
-  desc:"本地运行与训练 LLM / 扩散模型 UI，支持 Qwen4、DeepSeek-V4.1、FLUX 等。",
-  angle:"靠第一时间支持新模型回榜——本地跑新模型的默认入口。"},
- {rank:8,name:"forcedotcom/sf-skills",lang:"Python",total:1671,totalLabel:"1,671",board:"本周榜第 12",cat:"agent",catLabel:"Agent 与 Skill",starred:false,
-  desc:"Salesforce 官方 Agent Skills 集，兼容所有 AI 工具。",
-  angle:"Skill 成为企业软件新 API——企业软件开始用 Skill 对外开放能力。"},
- {rank:9,name:"danieldaeschle/rusty-teams",lang:"Rust",total:1855,totalLabel:"1,855",board:"今日榜第 10",cat:"info",catLabel:"非 AI 信息差",starred:false,
-  desc:"原生 Microsoft Teams 客户端，GPUI 生态。",
-  angle:"非 AI 信息差——原生客户端对抗 Electron，GPUI 生态值得一看。"},
- {rank:10,name:"flectar/mail",lang:"Rust",total:4803,totalLabel:"4,803",board:"本周榜第 14",cat:"info",catLabel:"非 AI 信息差",starred:false,
-  desc:"为速度而建的邮件客户端，空闲约 20MB 内存。",
-  angle:"非 AI 信息差——20MB 空闲内存的邮件客户端，轻量叙事的样本。"}
+ {rank:1,name:"shanraisshan/claude-code-best-practice",lang:"HTML",total:71279,totalLabel:"71,279",board:"今日榜第 3",cat:"agent",catLabel:"方法论合集",starred:true,
+  desc:"「从 vibe coding 到 agentic engineering」——Claude Code 最佳实践合集，把命令、子 Agent、Skill、Hooks 等用法系统化整理。",
+  angle:"你已收藏。继 mattpocock/skills、obra/superpowers 之后，「方法论/实践合集」再次冲进今日榜前三，说明大家缺的不是工具而是打法。选题角度：把这三份合集做一次对照拆解——「Claude Code 三大圣经横评」，对 AI 编程受众是常青选题，今天发正好接昨天的 Skill 目录战争。"},
+ {rank:2,name:"Zaneris/passenger",lang:"C#",total:1888,totalLabel:"1,888",board:"今日榜第 6",cat:"agent",catLabel:"Agent 原生 IDE",starred:false,
+  desc:"开源 C#/.NET IDE，基于 Avalonia 跨 Windows/macOS/Linux，带 Roslyn 编辑器、自研调试器（Hot Reload）、CPU/内存分析器，并内置给编码 Agent 用的 MCP server。",
+  angle:"「为 Agent 而建的 IDE」是新物种——不是给 IDE 加 AI 插件，而是从第一天就把 MCP 接口做进 IDE 本体。.NET 生态长期被 Visual Studio 锁定，开源替代 + Agent 原生是双重信息差，适合做给 .NET 开发者的抢先解读。"},
+ {rank:3,name:"jamwithai/production-agentic-rag-course",lang:"Python",total:10890,totalLabel:"10,890",board:"今日榜第 7 · 今日 +173",cat:"agent",catLabel:"Agentic RAG 课程",starred:false,
+  desc:"生产级 Agentic RAG 课程仓库，讲如何把 RAG 从 demo 做成可上线的 Agent 系统。",
+  angle:"RAG 没有过时，只是从「向量检索教程」进化成「Agentic RAG 工程课」。1 万 star 的课程型仓库说明学习资源仍是刚需（与你的收藏重心高度重合）。选题：拆它的课程结构做「2027 年学 RAG 该学什么」清单型图文。"},
+ {rank:4,name:"vllm-project/vllm-ascend",lang:"Python",total:3361,totalLabel:"3,361",board:"今日榜第 8",cat:"info",catLabel:"国产算力",starred:false,
+  desc:"社区维护的 vLLM 硬件插件，让 vLLM 跑在华为昇腾（Ascend）上。",
+  angle:"国产算力生态的晴雨表——主流推理框架对昇腾的适配进度，直接决定国产芯片能不能进生产环境。结合昨日 DeepSeek V4.1 Flash 与华为 Ascend 联合训练的消息，国产算力叙事在升温。适合做「昇腾跑大模型到底行不行」的实测向选题，信息差在国内受众侧。"},
+ {rank:5,name:"MiniMax-AI/minimax-code",lang:"TypeScript",total:3687,totalLabel:"3,687",board:"本周榜第 5",cat:"agent",catLabel:"国产 Coding Agent",starred:false,
+  desc:"MiniMax 官方的编码 Agent 产品仓库，主打「在成本与注意力约束下交付智能」。",
+  angle:"国产模型厂商亲自下场做 Coding Agent，且把「成本/注意力」写进定位——和昨天 MiniMax M4 方升评测全球第 10、2000 个 Agent 七天完成 523 道哥德巴赫子问题证明的消息互相印证。选题：国产 Coding Agent 横评（MiniMax Code vs Sakana Code vs Claude Code），成本维度是差异化切口。"},
+ {rank:6,name:"ArnasDon/wacrm",lang:"TypeScript",total:4919,totalLabel:"4,919",board:"本周榜第 18",cat:"info",catLabel:"非 AI 信息差",starred:false,
+  desc:"可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道、群发与无代码自动化，fork 改品牌即可上线。",
+  angle:"「模板即产品」——把一个垂直 SaaS 做成可 fork 的开源模板，是独立开发者的新打法。出海/跨境电商受众对 WhatsApp CRM 需求真实，适合做「开源模板变现」观察。"},
+ {rank:7,name:"aquasecurity/trivy",lang:"Go",total:40480,totalLabel:"40,480",board:"今日榜第 9",cat:"info",catLabel:"Agent 安全工具链",starred:false,
+  desc:"老牌安全扫描器，查容器、Kubernetes、代码仓库、云环境中的漏洞、错误配置、密钥与 SBOM。",
+  angle:"老工具回榜通常意味着安全事件或合规节点。结合本周 Decepticon（红队 Agent）持续霸榜、阿里开源 OpenGuardrail、Google Gemini Titanium 主打网络防御，「Agent 时代的安全工具链」正在成为一条完整叙事线，值得做一期串联解读。"},
+ {rank:8,name:"gofiber/fiber",lang:"Go",total:40676,totalLabel:"40,676",board:"今日榜第 10",cat:"info",catLabel:"非 AI 信息差",starred:false,
+  desc:"受 Express 启发的 Go Web 框架，主打极速。",
+  angle:"4 万 star 的老牌框架回榜，多半与新版本或生态动态有关（未核实具体原因）。作为非 AI 观察项保留：Go 生态的「Express 体验」路线依然有庞大受众。"},
+ {rank:9,name:"saadkamal/opensky",lang:"JavaScript",total:2904,totalLabel:"2,904",board:"热榜外新项目 · 2026-12-14 创建 · MIT",cat:"desktop",catLabel:"Skydive 开源替代",starred:false,
+  desc:"开源桌面 Agent，定位「OpenAI Skydive 的开源替代」：macOS/Windows/Linux 三平台，语音或文字指挥电脑操作，可走 ChatGPT（经 Codex）、Gemini Live 串流屏幕，或用 Ollama + Whisper 完全离线运行。",
+  angle:"Skydive 12-14 发布（本报 12-15 已报道），两天内开源替代就冲到近 3,000 star，且卖点精准打击 Skydive 的短板（仅 macOS、需订阅）：跨平台 + 可离线。这是今天信息差最浓的项目之一，适合立刻做实测。"},
+ {rank:10,name:"lymvista/DeskDive",lang:"Rust",total:1157,totalLabel:"1,157",board:"热榜外新项目 · 2026-12-15 创建",cat:"desktop",catLabel:"Skydive 开源替代",starred:false,
+  desc:"16.3 MB 的原生 Rust 桌面控制 Agent：毫秒级屏幕捕获（作者自报 1080p 捕获 p50 5.74ms，未独立核实），任意 OpenAI 兼容模型驱动，内置 stdio MCP server 可直接接 Claude Code/Codex/Cursor，危险动作有本地确认闸门。",
+  angle:"和 Opensky 同赛道但路线完全不同——极致轻量 + MCP 原生。两个项目放在一起，正好构成「桌面 Agent 开源替代潮」的完整选题：Electron 路线 vs 原生 Rust 路线，谁更适合当 Agent 的手。"}
 ];
 var maxTotal=Math.max.apply(null,REPOS.map(function(r){return r.total}));
 var listEl=document.getElementById("repo-list"),emptyEl=document.getElementById("repo-empty");
